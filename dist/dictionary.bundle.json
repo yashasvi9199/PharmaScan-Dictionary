@@ -2954,11 +2954,10 @@
     "atc": "A07AA"
   },
   {
-    "slug": "nyamyc",
-    "canonical": "nyamyc",
+    "slug": "nystatin",
+    "canonical": "nystatin",
     "names": [
-      "nystatin",
-      "nyamyc"
+      "nystatin"
     ],
     "atc": "A07AA02"
   },
@@ -42411,12 +42410,7 @@
       "goodys back",
       "body pain",
       "asprin",
-      "active ingredients acetaminophen 325 mg aspirin 500 mg nonsteroidal anti inflammatory drug",
-      "drug facts active ingredient acetaminophen 500 mg",
-      "maximum strength nighttime cold",
-      "active ingredients purposes acetaminophen 650 mg pain reliever",
-      "fever reducer diphenhydramine hcl 25 mg antihistamine",
-      "cough suppressant phenylephrine hcl 10 mg nasal decongestant"
+      "active ingredients acetaminophen 325 mg aspirin 500 mg nonsteroidal anti inflammatory drug"
     ],
     "atc": null
   },
@@ -43311,9 +43305,6 @@
       "bobbi brown primer plus protection broad spectrum spf50",
       "and oxybenzone",
       "active ingredients avobenzone 3 00 homosalate 5 00 octisalate 5 00 octocrylene 2 70 oxybenzone 3 00",
-      "dolce",
-      "gabbana everlast foundation spf 20 38c deep",
-      "active ingredients octisalate 3 5 octocrylene 5 titanium dioxide 0 5 zinc oxide 1 88 purpose sunscreen",
       "dior forever skin wear flawless skin true foundation spf 20 wless skin true foundation spf 20 10n neutral",
       "active ingredients octisalate 3 50 titanium dioxide 0 94 purpose sunscreen",
       "dior forever skin wear flawless skin true foundation spf 20 6w warm",
@@ -43329,8 +43320,7 @@
       "sunscreen spf 30",
       "homosalate 10",
       "octocrylene 10",
-      "purpose sunscreen agent",
-      "gabbana everlast foundation spf 20 17w medium"
+      "purpose sunscreen agent"
     ],
     "atc": null
   },
@@ -43877,19 +43867,13 @@
       "active ingredients zinc oxide 15 52",
       "sheer defense tinted spf 46",
       "active ingredient zinc oxide 12 octinoxate 7 5",
-      "baby mineral sunscreen spf55",
-      "active ingredients zinc oxide 20 0",
-      "baby mineral sunscreen probiotics spf55",
       "hampton sun spf30 mineral",
       "zinx oxide",
       "active ingredeints zinc oxide 20",
-      "mineral sunscreen spf 50",
       "kids face",
       "body sunscreen spf 50",
       "active ingredients zinc oxide 21 0",
       "titanium dioxide",
-      "kids mineral sunscreen spf50",
-      "active ingredients titanium dioxide 3 4 zinc oxide 16",
       "dr jart cicapair tiger grass camo",
       "active ingredients titanium dioxide 1 9 zinc oxide 2 9",
       "g m collin fps spf 45 uva uvb tinted sunscreen",
@@ -45304,14 +45288,6 @@
     "atc": null
   },
   {
-    "slug": "doxorubicin-hcl",
-    "canonical": "doxorubicin hcl",
-    "names": [
-      "doxorubicin hcl"
-    ],
-    "atc": null
-  },
-  {
     "slug": "iclevia",
     "canonical": "iclevia",
     "names": [
@@ -45608,8 +45584,9 @@
     "canonical": "witch hazel",
     "names": [
       "witch hazel",
-      "active ingredient witch hazel 86",
-      "purpose astringent"
+      "active ingredient witch hazel 100",
+      "purpose astringent",
+      "active ingredient witch hazel 86"
     ],
     "atc": null
   },
@@ -46110,6 +46087,7 @@
       "purpose antihistamine nasal decongestant",
       "valumeds 24 hour allergy relief",
       "180 mg purpose antihistamine",
+      "drug facts active ingredient fexofenadine hcl usp",
       "curist hives relief",
       "fexofenadine hcl 180 mg",
       "active ingredient fexofenadine hcl usp 180 mg",
