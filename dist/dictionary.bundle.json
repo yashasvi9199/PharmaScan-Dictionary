@@ -4681,28 +4681,14 @@
     "atc": "A11C"
   },
   {
-    "slug": "niacin",
-    "canonical": "niacin",
+    "slug": "vitamin-a",
+    "canonical": "vitamin a",
     "names": [
       "vitamin a",
       "ascorbic acid",
       "vitamin d",
       "na fluoride",
-      "tri vite with fluoride",
-      "na ascorbate",
-      "alpha tocopherol acetate",
-      "thiamine",
-      "riboflavin",
-      "niacin",
-      "pyridoxine",
-      "levomefolic acid",
-      "methylcobalamin",
-      "vitavera",
-      "ferrous fumarate",
-      "ferrous asparto glycinate",
-      "folic acid",
-      "integra f",
-      "polysacchride iron complex"
+      "tri vite with fluoride"
     ],
     "atc": "A11CA"
   },
@@ -6979,6 +6965,20 @@
       "ferrous glycine sulphate"
     ],
     "atc": "B03AA01"
+  },
+  {
+    "slug": "niacin",
+    "canonical": "niacin",
+    "names": [
+      "ferrous fumarate",
+      "ferrous asparto glycinate",
+      "folic acid",
+      "ascorbic acid",
+      "niacin",
+      "integra f",
+      "polysacchride iron complex"
+    ],
+    "atc": "B03AA02"
   },
   {
     "slug": "ferrous-gluconate",
@@ -13583,6 +13583,9 @@
       "herbaglow baiwooxia anti acne",
       "active ingredients salicylic acid 2 0",
       "purpose salicylic acid acne treatment",
+      "rexall medicated corn removers",
+      "active ingredient salicylic acid 40",
+      "purpose corn remover",
       "first aid beauty fab acne spot treatment",
       "active ingredients salicylic acid 2",
       "acne calming water",
@@ -13617,14 +13620,12 @@
       "purposes psoriasis",
       "seborrheic dermatitis",
       "medicated callus removers",
-      "active ingredient salicylic acid 40",
       "purpose callus remover",
       "medicated callus removers extra thick",
       "oil free daily face eqb",
       "salicylic acid 2",
       "active ingreient purpose salicylic acid 2 acne medication",
       "medicated corn removers",
-      "purpose corn remover",
       "skinpharmacy advanced acne therapy pore refining facial mask",
       "active ingredient salicylic acid 0 5",
       "purpose acne",
@@ -42398,6 +42399,8 @@
       "active ingredients acetaminophen 250 mg aspirin 250 mg caffeine 65 mg nonsteroidal anti inflammatory drug",
       "drug facts active ingredients acetaminophen 325 mg dextromethorphan hbr 10 mg phenylephrine hcl 5 mg",
       "fever reducer dextromethorphan hbr cough suppressant phenylephrine hcl antihistamine",
+      "extra strength acetaminophen",
+      "active ingredients acetaminophen 500 mg",
       "tension headache relief",
       "childrens tukol acetaminophen fever reducer pain reducer",
       "drug facts active ingredient acetaminophen 160 mg",
@@ -42410,7 +42413,8 @@
       "goodys back",
       "body pain",
       "asprin",
-      "active ingredients acetaminophen 325 mg aspirin 500 mg nonsteroidal anti inflammatory drug"
+      "active ingredients acetaminophen 325 mg aspirin 500 mg nonsteroidal anti inflammatory drug",
+      "drug facts active ingredient acetaminophen 500 mg"
     ],
     "atc": null
   },
@@ -43305,6 +43309,9 @@
       "bobbi brown primer plus protection broad spectrum spf50",
       "and oxybenzone",
       "active ingredients avobenzone 3 00 homosalate 5 00 octisalate 5 00 octocrylene 2 70 oxybenzone 3 00",
+      "dolce",
+      "gabbana everlast foundation spf 20 38c deep",
+      "active ingredients octisalate 3 5 octocrylene 5 titanium dioxide 0 5 zinc oxide 1 88 purpose sunscreen",
       "dior forever skin wear flawless skin true foundation spf 20 wless skin true foundation spf 20 10n neutral",
       "active ingredients octisalate 3 50 titanium dioxide 0 94 purpose sunscreen",
       "dior forever skin wear flawless skin true foundation spf 20 6w warm",
@@ -43320,7 +43327,8 @@
       "sunscreen spf 30",
       "homosalate 10",
       "octocrylene 10",
-      "purpose sunscreen agent"
+      "purpose sunscreen agent",
+      "gabbana everlast foundation spf 20 17w medium"
     ],
     "atc": null
   },
@@ -43769,8 +43777,8 @@
       "active ingredients avobenzone 3 homosalate 10 octilsalate 5 purpose sunscreen",
       "farmasi bb",
       "active ingredient butyl methoxydibenzoylmethane 2 95 ethylhexyl methoxycinnamate 7 35 homosalate 9 79 octocrylene 6 15 purpose sunscreen",
-      "play everyday sunscreen spf 50 with sunflower extract",
       "play everyday face spf 50",
+      "play everyday sunscreen spf 50 with sunflower extract",
       "active ingredients purpose avobenzone 3 sunscreen homosalate 10 sunscreen octisalate 5 sunscreen octocrylene 7 5 sunscreen",
       "uses helps prevent sunburn if used as directed with other sun protection measures",
       "early skin aging caused by the sun",
@@ -43923,6 +43931,8 @@
       "active ingredients zinc oxide 12 00 octinoxate 7 5",
       "sheer protection spf 30",
       "active ingredient zinc oxide",
+      "seaweed bath co invisible mineral spf 50",
+      "active ingredient zinc oxide 10 0",
       "baby diaper rash",
       "active ingredient zinc oxide 13",
       "sunski hot block mineral sunscreen stick spf 50",
@@ -44228,8 +44238,7 @@
       "stay agelesstinted mineral sunscreen broad spectrum spf 30",
       "dermaroller sunscreen spf 30",
       "drug facts active ingredients purpose titanium dioxide 10 20 sunscreen zinc oxide 3 70 sunscreen",
-      "uses helps prevent sunburn higher spf gives more sunburn protection provides moderate protection against sunburn",
-      "sun protect"
+      "uses helps prevent sunburn higher spf gives more sunburn protection provides moderate protection against sunburn"
     ],
     "atc": null
   },
@@ -44508,8 +44517,10 @@
       "purpose antiseptic",
       "degasa hand sanitizer lemon lime scent",
       "active ingredients ethyl alcohol 70 purpose antiseptic",
-      "fresh feels hand sanitizer mist ocean breeze scent",
+      "kroger white tea",
+      "rose scented hand sanitizer",
       "ethyl alcohol",
+      "fresh feels hand sanitizer mist ocean breeze scent",
       "active ingredient ethyl alcohol 70",
       "symmetry foaming hand sanitizer fragrance free with aloe",
       "vitamin e",
@@ -44551,6 +44562,7 @@
       "disinfection of hands",
       "skin",
       "disinfection of surgical site skin",
+      "ashley belle hand sanitizer strawberry meringue",
       "hand sanitizer 29ml 01",
       "active ingredient active ingredient purpose ethyl alcohol 65 v",
       "v antiseptic use hand sanitizer helps to reduce bacteria that potentially can cause disease for use when soap",
@@ -48693,17 +48705,6 @@
     "atc": null
   },
   {
-    "slug": "levocetirizine-dihydrochloride",
-    "canonical": "levocetirizine dihydrochloride",
-    "names": [
-      "levocetirizine dihydrochloride",
-      "active ingredient levocetirizine dihydrochloride usp",
-      "5 mg",
-      "purpose antihistamine"
-    ],
-    "atc": null
-  },
-  {
     "slug": "valacyclovir-hcl",
     "canonical": "valacyclovir hcl",
     "names": [
@@ -51504,18 +51505,6 @@
     "names": [
       "albuterol sulphate",
       "albuterol sulphate hfa"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "obagi-nu-derm-fx-system-normal-oily-skin-transformation-complexion-brightening-system",
-    "canonical": "obagi nu derm fx system normal oily skin transformation complexion brightening system",
-    "names": [
-      "obagi nu derm fx system normal oily skin transformation complexion brightening system",
-      "homosalate",
-      "octisalate",
-      "zinc oxide",
-      "active ingredients purpose homosalate 10 sunscreen octisalate 5 sunscreen zinc oxide 16 5 sunscreen"
     ],
     "atc": null
   },
