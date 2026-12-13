@@ -13694,9 +13694,10 @@
       "novonail",
       "tolnaftate 1",
       "antifungal",
-      "tolnafate",
+      "shailee antifungal medicated",
       "active ingredient tolnaftate 1",
       "purpose antifungal",
+      "tolnafate",
       "meijer athletes foot liquid",
       "foot odor control"
     ],
@@ -43333,70 +43334,6 @@
     "atc": null
   },
   {
-    "slug": "polyethylene-glycol-400",
-    "canonical": "polyethylene glycol 400",
-    "names": [
-      "polyethylene glycol 400",
-      "foster",
-      "thrive dry eye relief",
-      "active ingredient polyethylene glycol 400 1",
-      "purpose lubricant",
-      "propylene glycol",
-      "thrive lubricating tears lubricant eye",
-      "active ingredients polyethylene glycol 400 0 4 propylene glycol 0 3",
-      "purposes lubricant lubricant",
-      "tetrahydrozoline hcl",
-      "povidone",
-      "unspecified",
-      "dextran 70",
-      "goodsense eye advanced relief moisturizer",
-      "dextran",
-      "active ingredients dextran 70 0 1 polyethylene glycol 400 1 povidone 1 tetrahydrozoline hcl 0 05",
-      "purposes dextran 70 lubricant polyethylene glycol 400 lubricant povidone lubricant tetrahydrozoline hcl redness reliever",
-      "glitch advanced relief eye",
-      "active ingredients polyethylene glycol 400 1 tetrahydrozoline hci 0 05",
-      "purposes lubricant redness reliever",
-      "systane ultra",
-      "active ingredients purpose polyethylene glycol 400 0 4 lubricant propylene glycol 0 3 lubricant"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "polyethylene-glycol-3350",
-    "canonical": "polyethylene glycol 3350",
-    "names": [
-      "polyethylene glycol 3350",
-      "purelax",
-      "active ingredient polyethylene glycol 3350",
-      "17 g",
-      "purpose osmotic laxative",
-      "comfortlax",
-      "drug facts active ingredient polyethylene glycol 3350",
-      "usp 17 grams",
-      "topcare clearlax",
-      "mix in laxative packets",
-      "clearlax",
-      "17 grams"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "tetrahydrozoline-hcl",
-    "canonical": "tetrahydrozoline hcl",
-    "names": [
-      "tetrahydrozoline hcl",
-      "polyethylene glycol 400",
-      "foster",
-      "thrive advanced relief eye",
-      "active ingredients polyethylene glycol 400 1 tetrahydrozoline hcl 0 05",
-      "purposes lubricant redness reliever",
-      "thrive original formula eye",
-      "active ingredient tetrahydrozoline hcl 0 05",
-      "purpose redness reliever"
-    ],
-    "atc": null
-  },
-  {
     "slug": "isopropyl-alcohol",
     "canonical": "isopropyl alcohol",
     "names": [
@@ -43766,11 +43703,6 @@
       "sunscreen",
       "la roche posay laboratoire dermatologique anthelios 60 face light fluid sunscreen broad spectrum spf 60 water resistant 80 minutes",
       "active ingredients avobenzone 3 homosalate 10 octisalate 5 octocrylene 7",
-      "prequel lip visor nude spf 30",
-      "active ingredients avobenzone 3 0 octinoxate 7 5",
-      "purpose purpose sunscreen",
-      "gold dynamics skin boosting moisturizer broad spectrum spf 15 sunscreen",
-      "active ingredients avobenzone 3 homosalate 7 octisalate 5 octocrylene 10",
       "sheer touch sunscreen spf 55",
       "active ingredients avobenzone 3 homosalate 12 octisalate 5",
       "broad spectrum spf50 spf 50",
@@ -43929,17 +43861,12 @@
       "agent natuer holi dewy tinted skin purpose",
       "broad spectrum spf45",
       "active ingredients zinc oxide 12 00 octinoxate 7 5",
-      "sheer protection spf 30",
-      "active ingredient zinc oxide",
       "seaweed bath co invisible mineral spf 50",
       "active ingredient zinc oxide 10 0",
       "baby diaper rash",
       "active ingredient zinc oxide 13",
       "sunski hot block mineral sunscreen stick spf 50",
       "active ingredients zinc oxide 17 53 purpose sunscreen",
-      "hale",
-      "hush broad spectrum spf 30 spf 30",
-      "zinc oxide 13 50",
       "daily supergoop dose bioretinol mineral spf 40",
       "daily dose bioretinol mineral spf 40",
       "active ingredients zinc oxide 16 5",
@@ -44002,6 +43929,15 @@
     "names": [
       "zinc oxide 20 sunscreen",
       "purpose zinc oxide 20 sunscreen"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "zinc-oxide-13-50",
+    "canonical": "zinc oxide 13 50",
+    "names": [
+      "zinc oxide 13 50",
+      "sunscreen"
     ],
     "atc": null
   },
@@ -44490,19 +44426,6 @@
       "salicylic acid 17 w",
       "v",
       "wart remover"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "naphazoline-hcl",
-    "canonical": "naphazoline hcl",
-    "names": [
-      "naphazoline hcl",
-      "glycerin",
-      "foster",
-      "thrive redness relief eye",
-      "active ingredients glycerin 0 25 naphazoline hcl 0 012",
-      "purposes lubricant redness reliever"
     ],
     "atc": null
   },
@@ -45172,19 +45095,6 @@
     "atc": null
   },
   {
-    "slug": "propylene-glycol",
-    "canonical": "propylene glycol",
-    "names": [
-      "propylene glycol",
-      "polyethylene glycol 400",
-      "foster",
-      "thrive long lasting lubricant eye",
-      "active ingredients polyethylene glycol 400 0 4 propylene glycol 0 3",
-      "purposes lubricant lubricant"
-    ],
-    "atc": null
-  },
-  {
     "slug": "aura-lane-4-pc-hand-sanitizer-set-white-jasmine",
     "canonical": "aura lane 4 pc hand sanitizer set white jasmine",
     "names": [
@@ -45354,6 +45264,44 @@
     "atc": null
   },
   {
+    "slug": "polyethylene-glycol-3350",
+    "canonical": "polyethylene glycol 3350",
+    "names": [
+      "polyethylene glycol 3350",
+      "purelax",
+      "active ingredient polyethylene glycol 3350",
+      "17 g",
+      "purpose osmotic laxative",
+      "comfortlax",
+      "drug facts active ingredient polyethylene glycol 3350",
+      "usp 17 grams",
+      "topcare clearlax",
+      "mix in laxative packets",
+      "clearlax",
+      "17 grams"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "polyethylene-glycol-400",
+    "canonical": "polyethylene glycol 400",
+    "names": [
+      "polyethylene glycol 400",
+      "tetrahydrozoline hcl",
+      "povidone",
+      "unspecified",
+      "dextran 70",
+      "goodsense eye advanced relief moisturizer",
+      "dextran",
+      "active ingredients dextran 70 0 1 polyethylene glycol 400 1 povidone 1 tetrahydrozoline hcl 0 05",
+      "purposes dextran 70 lubricant polyethylene glycol 400 lubricant povidone lubricant tetrahydrozoline hcl redness reliever",
+      "propylene glycol",
+      "systane ultra",
+      "active ingredients purpose polyethylene glycol 400 0 4 lubricant propylene glycol 0 3 lubricant"
+    ],
+    "atc": null
+  },
+  {
     "slug": "verapamil-hcl",
     "canonical": "verapamil hcl",
     "names": [
@@ -45428,26 +45376,6 @@
     "names": [
       "ziprasidone hcl",
       "ziprasidone"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "white-petrolatum",
-    "canonical": "white petrolatum",
-    "names": [
-      "white petrolatum",
-      "medline",
-      "active ingredient white petrolatum 100 w",
-      "w",
-      "purpose skin protectant",
-      "crash",
-      "active ingredient white petrolatum usp",
-      "purpose skin protectant uses temporarily protects minor cuts",
-      "scrapes",
-      "burns helps relieve",
-      "prevent",
-      "temporarily protect chaged",
-      "chapped or cracked skin"
     ],
     "atc": null
   },
@@ -46135,9 +46063,6 @@
       "shoulder rub",
       "active ingredients purpose camphor 11 topical analgesic menthol 10 topical analgesic",
       "methyl salicylate",
-      "rite aid muscle rub ultra strength",
-      "active ingredients camphor 4 menthol 10 methyl salicylate 30",
-      "purpose camphor topical analgesic menthol topical analgesic methyl salicylate topical analgesic",
       "qian li zhui feng pain relieving",
       "active ingredients camphor 10 menthol 15 methyl salicylate 48",
       "purpose external analgesic external analgesic external analgesic",
@@ -46685,6 +46610,22 @@
     "names": [
       "chenodiol",
       "ctexli"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "white-petrolatum",
+    "canonical": "white petrolatum",
+    "names": [
+      "white petrolatum",
+      "crash",
+      "active ingredient white petrolatum usp",
+      "purpose skin protectant uses temporarily protects minor cuts",
+      "scrapes",
+      "burns helps relieve",
+      "prevent",
+      "temporarily protect chaged",
+      "chapped or cracked skin"
     ],
     "atc": null
   },
@@ -47983,13 +47924,9 @@
     "atc": null
   },
   {
-    "slug": "melaleuca-cajuputi-whole",
-    "canonical": "melaleuca cajuputi whole",
+    "slug": "melaleuca-6x-hpus-anti-yeast-agent-olive-extract-5x-hpus-anti-microbial",
+    "canonical": "melaleuca 6x hpus anti yeast agent olive extract 5x hpus anti microbial",
     "names": [
-      "melaleuca cajuputi whole",
-      "thymol",
-      "femiclear infection protection",
-      "vaginal",
       "melaleuca 6x hpus anti yeast agent olive extract 5x hpus anti microbial",
       "healing agent thymol 6x hpus anti bacterial agent",
       "this product is intended to help prevent bacterial vaginosis",
@@ -48701,6 +48638,17 @@
       "uses helps prevent sunburn if used as directed with other sun protection measures",
       "decreases the risk of skin cancer",
       "early skin aging caused by the sun"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "levocetirizine-dihydrochloride",
+    "canonical": "levocetirizine dihydrochloride",
+    "names": [
+      "levocetirizine dihydrochloride",
+      "active ingredient levocetirizine dihydrochloride usp",
+      "5 mg",
+      "purpose antihistamine"
     ],
     "atc": null
   },
@@ -51050,25 +50998,6 @@
     "atc": null
   },
   {
-    "slug": "mineral-oil",
-    "canonical": "mineral oil",
-    "names": [
-      "mineral oil",
-      "petrolatum",
-      "phenylephrine hcl",
-      "family care hemorrhoidal",
-      "active ingredients purpose mineral oil 14 protectant petrolatum 74 9 protectant phenylephrine hcl 0 25 vasoconstrictor",
-      "uses helps relieve the local itching",
-      "discomfort associated with hemorrhoids temporarily shrinks hemorrhoidal tissue",
-      "relieve burning temporarily provides a coating for relief of anorectal discomforts temporarily protects the inflamed",
-      "irritated anorectal surface to help make bowel movements less painful",
-      "winco hemorrhoidal",
-      "active ingredients purposes mineral oil 14 0 skin protectant petrolatum 74 9 skin protectant phenylephrine hcl 0 25 vasoconstrictor",
-      "relieves burning temporarily provides a coating for relief of anorectal discomforts temporarily protects the inflamed"
-    ],
-    "atc": null
-  },
-  {
     "slug": "ropivacaine-hcl",
     "canonical": "ropivacaine hcl",
     "names": [
@@ -51505,6 +51434,18 @@
     "names": [
       "albuterol sulphate",
       "albuterol sulphate hfa"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "obagi-nu-derm-fx-system-normal-oily-skin-transformation-complexion-brightening-system",
+    "canonical": "obagi nu derm fx system normal oily skin transformation complexion brightening system",
+    "names": [
+      "obagi nu derm fx system normal oily skin transformation complexion brightening system",
+      "homosalate",
+      "octisalate",
+      "zinc oxide",
+      "active ingredients purpose homosalate 10 sunscreen octisalate 5 sunscreen zinc oxide 16 5 sunscreen"
     ],
     "atc": null
   },
