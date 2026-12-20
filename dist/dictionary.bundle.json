@@ -321,8 +321,6 @@
       "hemorrhoid pain relief",
       "active ingredient lidocaine 5",
       "purpose lidocaine 5 local anesthetic",
-      "dynamo delay sample bottle",
-      "active ingredient lidocaine usp 13",
       "dr numb",
       "20",
       "benzocaine",
@@ -337,12 +335,6 @@
       "purpose pain reliever",
       "primo topical anesthetic",
       "candee caine topical anesthetic",
-      "stallion",
-      "delay creme",
-      "active ingredient benzocaine 5",
-      "purpose desensitizer",
-      "sta hard",
-      "desensitizing lubricant",
       "defend",
       "anesthetic liquid",
       "active ingredient benzocaine 20 0 w",
@@ -351,12 +343,10 @@
       "finafta",
       "active ingredients purpose benzocaine usp 5 anesthetic glycerin 33 demulcen",
       "purpose anesthetic demulcen",
-      "instant erection",
-      "ultimate erection enhancer",
       "anal ese",
       "desensitizer",
       "active ingredient benzocaine 7 5",
-      "anal blu",
+      "purpose desensitizer",
       "hurricaine topical anesthetic",
       "active ingredient benzocaine 20",
       "octinoxate",
@@ -762,6 +752,8 @@
       "antacid",
       "active ingredient calcium carbonate usp 500mg",
       "purpose antacid",
+      "rugby extra strength assorted berries",
+      "active ingredient calcium carbonate usp 750mg",
       "active ingredient calcium carbonate 10 gr",
       "magnesium hydroxide",
       "dimethicone",
@@ -784,7 +776,6 @@
       "es",
       "active ingredient calcium carbonate 750 mg",
       "extra strength",
-      "active ingredient calcium carbonate usp 750mg",
       "goodsense ultra strength antacid peppermint",
       "family wellness regular strength antacid 126 regular strength antacid",
       "active ingredient calcium carbonate 500 mg",
@@ -993,10 +984,10 @@
     "canonical": "20 mg",
     "names": [
       "omeprazole",
-      "active ingredient omeprazole 20 mg",
-      "purpose acid reducer",
       "active ingredient omeprazole usp",
-      "20 mg"
+      "20 mg",
+      "purpose acid reducer",
+      "active ingredient omeprazole 20 mg"
     ],
     "atc": "A02BC01"
   },
@@ -13575,9 +13566,6 @@
       "purpose acne medication",
       "cerave developed with dermatologists acne control cleanser",
       "purpose acne treatment",
-      "clear acne spot treatment",
-      "acne spot treatment",
-      "active ingredient salicylic acid 2 0",
       "replenix gly sal 10 2 cleanser",
       "active ingredient salicylic acid usp",
       "herbaglow baiwooxia anti acne",
@@ -13600,6 +13588,7 @@
       "aha",
       "bha swipes",
       "resurfacing treatment pads",
+      "active ingredient salicylic acid 2 0",
       "liquid corn",
       "callus remover",
       "active ingredient salicylic acid 17 w",
@@ -13607,8 +13596,6 @@
       "shailee psoriasis treatment",
       "active ingredient purpose salicylic acid 3 psoriasis",
       "dandruff seborrheic dermatitis",
-      "wart remover liquid",
-      "purpose wart remover",
       "even better clinical acne solutions",
       "active ingredients salicylic acid 0 5",
       "satinique anti dandruff scalp",
@@ -13629,14 +13616,13 @@
       "skinpharmacy advanced acne therapy pore refining facial mask",
       "active ingredient salicylic acid 0 5",
       "purpose acne",
-      "liquid wart remover",
       "medicated plantar wart remover",
+      "purpose wart remover",
       "wart removers",
       "compound w liquid first aid",
       "crystal clear acne treatment pads",
       "acne",
-      "vichy laboratoires normaderm acne control moisturizer",
-      "liquid callus remover"
+      "vichy laboratoires normaderm acne control moisturizer"
     ],
     "atc": "D01AE12"
   },
@@ -13759,10 +13745,7 @@
       "active ingredient povidone iodine 10",
       "lightning x povidone iodine wipe",
       "povidone iodine wipe",
-      "purpose",
-      "medichoice pvp",
-      "10 w",
-      "w purpose antiseptic"
+      "purpose"
     ],
     "atc": "D01AE24"
   },
@@ -18954,10 +18937,11 @@
     "atc": "H03AA"
   },
   {
-    "slug": "levothyroxine-na",
-    "canonical": "levothyroxine na",
+    "slug": "thyquidity",
+    "canonical": "thyquidity",
     "names": [
-      "levothyroxine na"
+      "levothyroxine na",
+      "thyquidity"
     ],
     "atc": "H03AA01"
   },
@@ -34168,11 +34152,10 @@
     "atc": "N06BA06"
   },
   {
-    "slug": "provigil",
-    "canonical": "provigil",
+    "slug": "modafinil",
+    "canonical": "modafinil",
     "names": [
-      "modafinil",
-      "provigil"
+      "modafinil"
     ],
     "atc": "N06BA07"
   },
@@ -36806,10 +36789,7 @@
     "slug": "tiotropium-bromide",
     "canonical": "tiotropium bromide",
     "names": [
-      "tiotropium bromide",
-      "olodaterol hcl",
-      "stiolto respimat",
-      "olodaterol"
+      "tiotropium bromide"
     ],
     "atc": "R03BB04"
   },
@@ -42182,6 +42162,17 @@
     "atc": null
   },
   {
+    "slug": "active-ingredients-glycerin-0-2-hypromellose-0-2-polyethylene-glycol-1",
+    "canonical": "active ingredients glycerin 0 2 hypromellose 0 2 polyethylene glycol 1",
+    "names": [
+      "active ingredients glycerin 0 2 hypromellose 0 2 polyethylene glycol 1",
+      "purpose glycerin lubricant hypromellose lubricant polyethylene glycol 400 lubricant",
+      "active ingredient glycerin 0 2 hypromellose 0 2 polyethylene glycol 400 1",
+      "purpose lubricant lubricant lubricant"
+    ],
+    "atc": null
+  },
+  {
     "slug": "benzalkonium-cl",
     "canonical": "benzalkonium cl",
     "names": [
@@ -43703,6 +43694,11 @@
       "sunscreen",
       "la roche posay laboratoire dermatologique anthelios 60 face light fluid sunscreen broad spectrum spf 60 water resistant 80 minutes",
       "active ingredients avobenzone 3 homosalate 10 octisalate 5 octocrylene 7",
+      "prequel lip visor nude spf 30",
+      "active ingredients avobenzone 3 0 octinoxate 7 5",
+      "purpose purpose sunscreen",
+      "gold dynamics skin boosting moisturizer broad spectrum spf 15 sunscreen",
+      "active ingredients avobenzone 3 homosalate 7 octisalate 5 octocrylene 10",
       "sheer touch sunscreen spf 55",
       "active ingredients avobenzone 3 homosalate 12 octisalate 5",
       "broad spectrum spf50 spf 50",
@@ -43861,12 +43857,17 @@
       "agent natuer holi dewy tinted skin purpose",
       "broad spectrum spf45",
       "active ingredients zinc oxide 12 00 octinoxate 7 5",
+      "sheer protection spf 30",
+      "active ingredient zinc oxide",
       "seaweed bath co invisible mineral spf 50",
       "active ingredient zinc oxide 10 0",
       "baby diaper rash",
       "active ingredient zinc oxide 13",
       "sunski hot block mineral sunscreen stick spf 50",
       "active ingredients zinc oxide 17 53 purpose sunscreen",
+      "hale",
+      "hush broad spectrum spf 30 spf 30",
+      "zinc oxide 13 50",
       "daily supergoop dose bioretinol mineral spf 40",
       "daily dose bioretinol mineral spf 40",
       "active ingredients zinc oxide 16 5",
@@ -43929,15 +43930,6 @@
     "names": [
       "zinc oxide 20 sunscreen",
       "purpose zinc oxide 20 sunscreen"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "zinc-oxide-13-50",
-    "canonical": "zinc oxide 13 50",
-    "names": [
-      "zinc oxide 13 50",
-      "sunscreen"
     ],
     "atc": null
   },
@@ -44385,9 +44377,7 @@
       "amlodipine besylate",
       "benazepril hcl",
       "amlodipine",
-      "olmesartan medoxomil",
-      "atorvastatin calcium trihydrate",
-      "atorvastatin"
+      "olmesartan medoxomil"
     ],
     "atc": null
   },
@@ -44516,9 +44506,7 @@
       "antimicrobial",
       "hand sanitizer 2oz 2pk with aloe vera",
       "hand sanitizer 2oz 2pk lemon",
-      "hand sanitizer 2oz 2pk lavender",
-      "hand sanitizer cucumber aloe",
-      "organic ethyl alcohol"
+      "hand sanitizer 2oz 2pk lavender"
     ],
     "atc": null
   },
@@ -45173,11 +45161,9 @@
     "atc": null
   },
   {
-    "slug": "vamousse-pro-total-lice-emergency-kit",
-    "canonical": "vamousse pro total lice emergency kit",
+    "slug": "vamousse-lice-treatment-natrum-muriaticum-2x-vamousse-lice-defense-daily-shampoo-eucalyptus-globulus-2x-natrum-muriaticum-2x",
+    "canonical": "vamousse lice treatment natrum muriaticum 2x vamousse lice defense daily shampoo eucalyptus globulus 2x natrum muriaticum 2x",
     "names": [
-      "vamousse pro total lice emergency kit",
-      "pediculicide",
       "vamousse lice treatment natrum muriaticum 2x vamousse lice defense daily shampoo eucalyptus globulus 2x natrum muriaticum 2x",
       "purpose pediculicide"
     ],
@@ -45206,6 +45192,14 @@
     "names": [
       "duloxetine hcl",
       "duloxetine delayed"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "doxorubicin-hcl",
+    "canonical": "doxorubicin hcl",
+    "names": [
+      "doxorubicin hcl"
     ],
     "atc": null
   },
@@ -45376,6 +45370,26 @@
     "names": [
       "ziprasidone hcl",
       "ziprasidone"
+    ],
+    "atc": null
+  },
+  {
+    "slug": "white-petrolatum",
+    "canonical": "white petrolatum",
+    "names": [
+      "white petrolatum",
+      "medline",
+      "active ingredient white petrolatum 100 w",
+      "w",
+      "purpose skin protectant",
+      "crash",
+      "active ingredient white petrolatum usp",
+      "purpose skin protectant uses temporarily protects minor cuts",
+      "scrapes",
+      "burns helps relieve",
+      "prevent",
+      "temporarily protect chaged",
+      "chapped or cracked skin"
     ],
     "atc": null
   },
@@ -46013,30 +46027,6 @@
     "atc": null
   },
   {
-    "slug": "fexofenadine-hcl",
-    "canonical": "fexofenadine hcl",
-    "names": [
-      "fexofenadine hcl",
-      "active ingredient fexofenadine hcl usp",
-      "180 mg",
-      "purpose antihistamine",
-      "pseudoephedrine hcl",
-      "active ingredient fexofenadine hcl",
-      "usp 60 mg pseudoephedrine hcl",
-      "usp 120 mg",
-      "purpose antihistamine nasal decongestant",
-      "valumeds 24 hour allergy relief",
-      "180 mg purpose antihistamine",
-      "drug facts active ingredient fexofenadine hcl usp",
-      "curist hives relief",
-      "fexofenadine hcl 180 mg",
-      "active ingredient fexofenadine hcl usp 180 mg",
-      "childrens allergy relief",
-      "active ingredient fexofenadine hcl usp 30 mg"
-    ],
-    "atc": null
-  },
-  {
     "slug": "camphor-4-8-eucalyptus-oil-1-2-menthol-2-6-purpose-cough-suppressant-topical-analgesic-cough-suppressant-cough-suppressant-topical-analgesic",
     "canonical": "camphor 4 8 eucalyptus oil 1 2 menthol 2 6 purpose cough suppressant topical analgesic cough suppressant cough suppressant topical analgesic",
     "names": [
@@ -46467,6 +46457,30 @@
     "atc": null
   },
   {
+    "slug": "fexofenadine-hcl",
+    "canonical": "fexofenadine hcl",
+    "names": [
+      "fexofenadine hcl",
+      "active ingredient fexofenadine hcl usp",
+      "180 mg",
+      "purpose antihistamine",
+      "pseudoephedrine hcl",
+      "active ingredient fexofenadine hcl",
+      "usp 60 mg pseudoephedrine hcl",
+      "usp 120 mg",
+      "purpose antihistamine nasal decongestant",
+      "valumeds 24 hour allergy relief",
+      "180 mg purpose antihistamine",
+      "drug facts active ingredient fexofenadine hcl usp",
+      "curist hives relief",
+      "fexofenadine hcl 180 mg",
+      "active ingredient fexofenadine hcl usp 180 mg",
+      "childrens allergy relief",
+      "active ingredient fexofenadine hcl usp 30 mg"
+    ],
+    "atc": null
+  },
+  {
     "slug": "trolamine-salicylate",
     "canonical": "trolamine salicylate",
     "names": [
@@ -46610,22 +46624,6 @@
     "names": [
       "chenodiol",
       "ctexli"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "white-petrolatum",
-    "canonical": "white petrolatum",
-    "names": [
-      "white petrolatum",
-      "crash",
-      "active ingredient white petrolatum usp",
-      "purpose skin protectant uses temporarily protects minor cuts",
-      "scrapes",
-      "burns helps relieve",
-      "prevent",
-      "temporarily protect chaged",
-      "chapped or cracked skin"
     ],
     "atc": null
   },
@@ -48136,6 +48134,22 @@
     "atc": null
   },
   {
+    "slug": "topcare-multi-symptom-flu-relief-combo-pack",
+    "canonical": "topcare multi symptom flu relief combo pack",
+    "names": [
+      "topcare multi symptom flu relief combo pack",
+      "acetaminophen",
+      "dextromethorphan hbr",
+      "chlorpheniramine maleate",
+      "active ingredients acetaminophen 1000 mg dextromethorphan hbr 30 mg",
+      "active ingredients acetaminophen 1000 mg chlorpheniramine maleate 4 mg dextromethorphan hbr 30 mg",
+      "purposes pain reliever",
+      "fever reducer cough suppressant",
+      "fever reducer antihistamine cough suppressant"
+    ],
+    "atc": null
+  },
+  {
     "slug": "allergy-active-ingredient-fexofenadine-hcl-usp",
     "canonical": "allergy active ingredient fexofenadine hcl usp",
     "names": [
@@ -48816,9 +48830,8 @@
       "purpose skin protectant",
       "cetaphil eczema rapid relief",
       "active ingredients purpose colloidal oatmeal 2 skin protectant",
-      "eczema hand relief",
-      "active ingredient colloidal oatmeal 1",
-      "aveeno baby eczema therapy nighttime balm"
+      "aveeno baby eczema therapy nighttime balm",
+      "active ingredient colloidal oatmeal 1"
     ],
     "atc": null
   },
@@ -49505,82 +49518,6 @@
     "canonical": "heparin na",
     "names": [
       "heparin na"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "foeniculum-vulgare-fruit",
-    "canonical": "foeniculum vulgare fruit",
-    "names": [
-      "foeniculum vulgare fruit",
-      "ammonium bromide",
-      "fucus vesiculosus",
-      "egg phospholipids",
-      "petroselinum crispum whole",
-      "capsicum",
-      "galium aparine whole",
-      "goldenseal",
-      "sus scrofa pituitary gland",
-      "k dichromate",
-      "skim milk",
-      "phytolacca americana root",
-      "thyroid",
-      "bovine",
-      "bos taurus thymus",
-      "bos taurus pituitary gland",
-      "posterior",
-      "antimony trisulfide",
-      "silver",
-      "oyster shell calcium carbonate",
-      "crude",
-      "epinephrine",
-      "phosphorus",
-      "weight loss support plus immune support",
-      "foeniculum vulgare",
-      "ammonium bromatum",
-      "lecithin",
-      "petroselinum sativum",
-      "capsicum annuum",
-      "galium aparine",
-      "hydrastis canadensis",
-      "hypothalamus suis",
-      "kali bichromicum",
-      "lac defloratum",
-      "phytolacca decandra",
-      "thyroidinum",
-      "thymus",
-      "pituitarum posterium",
-      "antimonium crudum",
-      "argentum metallicum",
-      "calcarea carbonica",
-      "adrenalinum",
-      "active ingredients foeniculum vulgare 2x",
-      "ammonium bromatum 3x",
-      "fucus vesiculosus 3x",
-      "lecithin 3x",
-      "petroselinum sativum 3x",
-      "capsicum annuum 6x",
-      "galium aparine 6x",
-      "hydrastis canadensis 6x",
-      "hypothalamus suis 6x",
-      "kali bichromicum 6x",
-      "lac defloratum 6x",
-      "phytolacca decandra 6x",
-      "thyroidinum 6x",
-      "thymus 6x",
-      "12x",
-      "30x",
-      "pituitarum posterium 8x",
-      "antimonium crudum 9x",
-      "argentum metallicum 9x",
-      "calcarea carbonica 9x",
-      "adrenalinum 12x",
-      "phosphorus 12x",
-      "purpose appetite suppressant to control empty feeling in stomach otherwise relieved by eating helps with metabolic tendencies to gain weight",
-      "helps to suppress cravings aids in mobilization of fatty tissue",
-      "resets the hypothalamus",
-      "provides immune support claims based on traditional homeopathic practice",
-      "not accepted medical evidence not fda evaluated"
     ],
     "atc": null
   },
@@ -50998,6 +50935,25 @@
     "atc": null
   },
   {
+    "slug": "mineral-oil",
+    "canonical": "mineral oil",
+    "names": [
+      "mineral oil",
+      "petrolatum",
+      "phenylephrine hcl",
+      "family care hemorrhoidal",
+      "active ingredients purpose mineral oil 14 protectant petrolatum 74 9 protectant phenylephrine hcl 0 25 vasoconstrictor",
+      "uses helps relieve the local itching",
+      "discomfort associated with hemorrhoids temporarily shrinks hemorrhoidal tissue",
+      "relieve burning temporarily provides a coating for relief of anorectal discomforts temporarily protects the inflamed",
+      "irritated anorectal surface to help make bowel movements less painful",
+      "winco hemorrhoidal",
+      "active ingredients purposes mineral oil 14 0 skin protectant petrolatum 74 9 skin protectant phenylephrine hcl 0 25 vasoconstrictor",
+      "relieves burning temporarily provides a coating for relief of anorectal discomforts temporarily protects the inflamed"
+    ],
+    "atc": null
+  },
+  {
     "slug": "ropivacaine-hcl",
     "canonical": "ropivacaine hcl",
     "names": [
@@ -51011,20 +50967,6 @@
     "names": [
       "diethylpropion hcl",
       "diethylpropion hcl er"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "hypromelloses",
-    "canonical": "hypromelloses",
-    "names": [
-      "hypromelloses",
-      "glycerin",
-      "polyethylene glycol 400",
-      "sunmark dry eye relief",
-      "hypromellose",
-      "active ingredients glycerin 0 2 hypromellose 0 2 polyethylene glycol 1",
-      "purpose glycerin lubricant hypromellose lubricant polyethylene glycol 400 lubricant"
     ],
     "atc": null
   },
