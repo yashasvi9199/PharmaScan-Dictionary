@@ -335,6 +335,12 @@
       "purpose pain reliever",
       "primo topical anesthetic",
       "candee caine topical anesthetic",
+      "stallion",
+      "delay creme",
+      "active ingredient benzocaine 5",
+      "purpose desensitizer",
+      "sta hard",
+      "desensitizing lubricant",
       "defend",
       "anesthetic liquid",
       "active ingredient benzocaine 20 0 w",
@@ -343,10 +349,12 @@
       "finafta",
       "active ingredients purpose benzocaine usp 5 anesthetic glycerin 33 demulcen",
       "purpose anesthetic demulcen",
+      "instant erection",
+      "ultimate erection enhancer",
       "anal ese",
       "desensitizer",
       "active ingredient benzocaine 7 5",
-      "purpose desensitizer",
+      "anal blu",
       "hurricaine topical anesthetic",
       "active ingredient benzocaine 20",
       "octinoxate",
@@ -13578,10 +13586,6 @@
       "active ingredients salicylic acid 2",
       "acne calming water",
       "active ingredients salicylic acid 1 purpose acne treatment",
-      "wart remover",
-      "active ingredient salicylic acid 40 w",
-      "w",
-      "purpose wart removal",
       "dercos salicylic acid anti dandruff serum",
       "active ingredient salicylic acid 1 85",
       "purpose antidandruff",
@@ -13592,10 +13596,13 @@
       "liquid corn",
       "callus remover",
       "active ingredient salicylic acid 17 w",
+      "w",
       "purpose corn",
       "shailee psoriasis treatment",
       "active ingredient purpose salicylic acid 3 psoriasis",
       "dandruff seborrheic dermatitis",
+      "wart remover liquid",
+      "purpose wart remover",
       "even better clinical acne solutions",
       "active ingredients salicylic acid 0 5",
       "satinique anti dandruff scalp",
@@ -13616,13 +13623,15 @@
       "skinpharmacy advanced acne therapy pore refining facial mask",
       "active ingredient salicylic acid 0 5",
       "purpose acne",
+      "liquid wart remover",
       "medicated plantar wart remover",
-      "purpose wart remover",
       "wart removers",
+      "active ingredient salicylic acid 40 w",
       "compound w liquid first aid",
       "crystal clear acne treatment pads",
       "acne",
-      "vichy laboratoires normaderm acne control moisturizer"
+      "vichy laboratoires normaderm acne control moisturizer",
+      "liquid callus remover"
     ],
     "atc": "D01AE12"
   },
@@ -28922,8 +28931,6 @@
       "active ingredient capsaicin 0 11",
       "purpose topical analgesic",
       "active ingredient capsaicin 0 12",
-      "nufabrx medicine infused ankle sleeve",
-      "active ingredient capsaicin 0 25 to 0 25",
       "capsaicin 0 035",
       "active ingredient capsaicin 0 035",
       "active ingredient capsaicin 0 025"
@@ -34152,10 +34159,11 @@
     "atc": "N06BA06"
   },
   {
-    "slug": "modafinil",
-    "canonical": "modafinil",
+    "slug": "provigil",
+    "canonical": "provigil",
     "names": [
-      "modafinil"
+      "modafinil",
+      "provigil"
     ],
     "atc": "N06BA07"
   },
@@ -36789,7 +36797,10 @@
     "slug": "tiotropium-bromide",
     "canonical": "tiotropium bromide",
     "names": [
-      "tiotropium bromide"
+      "tiotropium bromide",
+      "olodaterol hcl",
+      "stiolto respimat",
+      "olodaterol"
     ],
     "atc": "R03BB04"
   },
@@ -43286,8 +43297,6 @@
       "active ingredients octisalate 5 0 homosalate 5 0 avobenzone 2 0 octocrylene 2 0",
       "isa knox anew solaire everyday face protection broad spectrum spf 50 sunscreen",
       "active ingredients avobenzone 2 7 homosalate 9 0 octisalate 4 5 octocrylene 9 0",
-      "belif the true aqua bomb sunscreen broad spectrum spf 50",
-      "active ingredients avobenzone 2 7 homosalate 9 octisalate 4 5 octocrylene 9",
       "zinc oxide",
       "uv daily hydration tinted",
       "octisalat",
@@ -43784,8 +43793,8 @@
       "balmere mineral sunscreen moisturizer primer active ingredients",
       "balmere mineral sunscreen moisturizer primer purpose",
       "colorescience total protection no show mineral sunscreen",
-      "colorescience total protection no show mineral sunscreen active ingredients",
-      "colorescience total protection no show mineral sunscreen purpose",
+      "colorescience total protection no show mineral sunscreen ndc 68078 066 active ingredient",
+      "colorescience total protection no show mineral sunscreen ndc 68078 066 purpose",
       "diaper rash",
       "active ingredient zinc oxide 40",
       "inde wild",
@@ -44377,7 +44386,9 @@
       "amlodipine besylate",
       "benazepril hcl",
       "amlodipine",
-      "olmesartan medoxomil"
+      "olmesartan medoxomil",
+      "atorvastatin calcium trihydrate",
+      "atorvastatin"
     ],
     "atc": null
   },
@@ -44471,6 +44482,7 @@
       "active ingredient ethyl alcohol 70 v",
       "smart care coco cabana hand sanitizer",
       "antiseptic",
+      "smart care pear hand sanitizer",
       "awas alcoholspray",
       "disinfection of hands",
       "skin",
@@ -46027,6 +46039,30 @@
     "atc": null
   },
   {
+    "slug": "fexofenadine-hcl",
+    "canonical": "fexofenadine hcl",
+    "names": [
+      "fexofenadine hcl",
+      "active ingredient fexofenadine hcl usp",
+      "180 mg",
+      "purpose antihistamine",
+      "pseudoephedrine hcl",
+      "active ingredient fexofenadine hcl",
+      "usp 60 mg pseudoephedrine hcl",
+      "usp 120 mg",
+      "purpose antihistamine nasal decongestant",
+      "valumeds 24 hour allergy relief",
+      "180 mg purpose antihistamine",
+      "drug facts active ingredient fexofenadine hcl usp",
+      "curist hives relief",
+      "fexofenadine hcl 180 mg",
+      "active ingredient fexofenadine hcl usp 180 mg",
+      "childrens allergy relief",
+      "active ingredient fexofenadine hcl usp 30 mg"
+    ],
+    "atc": null
+  },
+  {
     "slug": "camphor-4-8-eucalyptus-oil-1-2-menthol-2-6-purpose-cough-suppressant-topical-analgesic-cough-suppressant-cough-suppressant-topical-analgesic",
     "canonical": "camphor 4 8 eucalyptus oil 1 2 menthol 2 6 purpose cough suppressant topical analgesic cough suppressant cough suppressant topical analgesic",
     "names": [
@@ -46453,30 +46489,6 @@
     "names": [
       "cetirizine 10mg",
       "antihistamine"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "fexofenadine-hcl",
-    "canonical": "fexofenadine hcl",
-    "names": [
-      "fexofenadine hcl",
-      "active ingredient fexofenadine hcl usp",
-      "180 mg",
-      "purpose antihistamine",
-      "pseudoephedrine hcl",
-      "active ingredient fexofenadine hcl",
-      "usp 60 mg pseudoephedrine hcl",
-      "usp 120 mg",
-      "purpose antihistamine nasal decongestant",
-      "valumeds 24 hour allergy relief",
-      "180 mg purpose antihistamine",
-      "drug facts active ingredient fexofenadine hcl usp",
-      "curist hives relief",
-      "fexofenadine hcl 180 mg",
-      "active ingredient fexofenadine hcl usp 180 mg",
-      "childrens allergy relief",
-      "active ingredient fexofenadine hcl usp 30 mg"
     ],
     "atc": null
   },
@@ -48737,6 +48749,15 @@
     "atc": null
   },
   {
+    "slug": "ciprofloxacin-hcl",
+    "canonical": "ciprofloxacin hcl",
+    "names": [
+      "ciprofloxacin hcl",
+      "ciprofloxacin"
+    ],
+    "atc": null
+  },
+  {
     "slug": "buprenorphine-hcl",
     "canonical": "buprenorphine hcl",
     "names": [
@@ -48830,8 +48851,9 @@
       "purpose skin protectant",
       "cetaphil eczema rapid relief",
       "active ingredients purpose colloidal oatmeal 2 skin protectant",
-      "aveeno baby eczema therapy nighttime balm",
-      "active ingredient colloidal oatmeal 1"
+      "eczema hand relief",
+      "active ingredient colloidal oatmeal 1",
+      "aveeno baby eczema therapy nighttime balm"
     ],
     "atc": null
   },
@@ -51484,87 +51506,6 @@
       "hydrocortisone",
       "neomycin",
       "polymyxin b sulfates"
-    ],
-    "atc": null
-  },
-  {
-    "slug": "cairina-moschata-heart",
-    "canonical": "cairina moschata heart",
-    "names": [
-      "cairina moschata heart",
-      "liver autolysate",
-      "azadirachta indica bark",
-      "baptisia tinctoria root",
-      "bryonia alba root",
-      "crotalus horridus horridus venom",
-      "echinacea angustifolia",
-      "eupatorium perfoliatum flowering top",
-      "ferrum phosphoricum",
-      "gelsemium sempervirens root",
-      "ginkgo",
-      "influenza a virus a",
-      "singapore",
-      "gp1908",
-      "2015 ivr 180 antigen",
-      "infimh 16 0019",
-      "2016 nib 104 antigen",
-      "influenza b virus b",
-      "maryland",
-      "15",
-      "2016 antigen",
-      "phuket",
-      "3073",
-      "2013 antigen",
-      "sus scrofa nasal mucosa",
-      "phytolacca americana root",
-      "pinus sylvestris leafy twig",
-      "rancid beef",
-      "selenium",
-      "stillingia sylvatica root",
-      "flu tone",
-      "anas barbariae",
-      "hepatis et cordis extractum",
-      "azadirachta indica",
-      "baptisia tinctoria",
-      "bryonia",
-      "crotalus horridus",
-      "echinacea",
-      "eupatorium perfoliatum",
-      "gelsemium sempervirens",
-      "ginkgo biloba",
-      "influenzinum",
-      "mucosa nasalis suis",
-      "phytolacca decandra",
-      "pinus sylvestris",
-      "pyrogenium",
-      "selenium metallicum",
-      "stillingia sylvatica",
-      "active ingredients 59 1 ml contains 4 34 of anas barbariae 15c",
-      "30c",
-      "azadirachta 12x",
-      "baptisia 4x",
-      "bryonia 12x",
-      "crotalus hor 15x",
-      "echinacea 4x",
-      "eupatorium perf 30x",
-      "ferrum phos 12x",
-      "gelsemium 6x",
-      "ginkgo 4x",
-      "influenzinum 30x",
-      "mucosa nas 9x",
-      "12x",
-      "6c",
-      "phytolacca 4x",
-      "pinus syl 9x",
-      "pyrogenium 30x",
-      "selenium 12x",
-      "stillingia 4x claims based on traditional homeopathic practice",
-      "not accepted medical evidence not fda evaluated",
-      "purpose temporary relief of flu like symptoms such as aches",
-      "fever",
-      "nausea",
-      "cough",
-      "fatigue"
     ],
     "atc": null
   },
